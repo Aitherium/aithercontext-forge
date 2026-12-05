@@ -1,0 +1,21 @@
+{
+  "name": "aithercontext-forge",
+  "version": "1.0.0",
+  "description": "AitherContext — Atlassian Forge + Rovo MCP Ship Readiness & Context Ledger bridging Jira, Confluence, Bitbucket, Teamwork Graph, and local-first human Decision Card gates.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.4"
+  }
+}
