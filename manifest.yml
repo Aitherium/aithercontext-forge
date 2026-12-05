@@ -34,7 +34,7 @@ modules:
         - list-context-gaps
         - request-human-decision-gate
 
-  rovo:action:
+  action:
     - key: get-issue-context-graph
       name: Get Issue Context Graph
       function: rovo-get-context-graph
@@ -80,7 +80,7 @@ modules:
           description: Filter by low, medium, high, or critical
     - key: request-human-decision-gate
       name: Request Human Decision Gate
-      function: rovo-request-decision-gate
+      function: rovo-decision-gate
       actionVerb: CREATE
       description: Emit a signed human decision gate payload for local-first approval (e.g. awdesk Decision Card or webhook).
       inputs:
@@ -118,7 +118,7 @@ modules:
       handler: rovo/actions.evaluateShipReadinessAction
     - key: rovo-list-context-gaps
       handler: rovo/actions.listContextGapsAction
-    - key: rovo-request-decision-gate
+    - key: rovo-decision-gate
       handler: rovo/actions.requestHumanDecisionGateAction
 
 resources:

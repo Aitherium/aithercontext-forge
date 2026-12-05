@@ -1,5 +1,5 @@
 ---
-name: aithercontext-ship-check
+name: ship-check
 description: Cross-product Jira, Confluence, and Teamwork Graph ship-readiness verification skill.
 ---
 
