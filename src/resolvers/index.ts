@@ -1,11 +1,11 @@
-import { ContextGraphService } from '../services/contextGraph.js';
-import { evaluateShipReadiness } from '../services/readiness.js';
+import { ContextGraphService } from '../services/contextGraph';
+import { evaluateShipReadiness } from '../services/readiness';
 import {
   buildDecisionGateRequest,
   dispatchDecisionGate,
   signDecisionGate,
-} from '../bridge/decisionCard.js';
-import { IssueContextGraph, ShipReadinessReport } from '../types/context.js';
+} from '../bridge/decisionCard';
+import { IssueContextGraph, ShipReadinessReport } from '../types/context';
 
 export interface LedgerPanelPayload {
   graph: IssueContextGraph;

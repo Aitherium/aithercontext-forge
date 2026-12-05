@@ -1,5 +1,5 @@
-import { LedgerPanelPayload } from '../resolvers/index.js';
-import { ReadinessVerdict, Severity } from '../types/context.js';
+import { LedgerPanelPayload } from '../resolvers/index';
+import { ReadinessVerdict, Severity } from '../types/context';
 
 export interface PanelDisplayModel {
   headerTitle: string;

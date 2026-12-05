@@ -1,12 +1,12 @@
 import { z } from 'zod';
-import { ContextGraphService } from '../services/contextGraph.js';
-import { evaluateShipReadiness, filterGapsBySeverity } from '../services/readiness.js';
+import { ContextGraphService } from '../services/contextGraph';
+import { evaluateShipReadiness, filterGapsBySeverity } from '../services/readiness';
 import {
   buildDecisionGateRequest,
   dispatchDecisionGate,
   signDecisionGate,
-} from '../bridge/decisionCard.js';
-import { SeveritySchema } from '../types/context.js';
+} from '../bridge/decisionCard';
+import { SeveritySchema } from '../types/context';
 
 export interface McpToolDefinition {
   name: string;

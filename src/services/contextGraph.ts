@@ -5,7 +5,7 @@ import {
   IssueContextGraphSchema,
   JiraIssueSummary,
   TeamworkGraphEdge,
-} from '../types/context.js';
+} from '../types/context';
 
 /**
  * Adapter boundary for fetching live Atlassian product data.

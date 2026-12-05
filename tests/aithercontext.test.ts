@@ -2,18 +2,18 @@ import { describe, expect, it } from 'vitest';
 import {
   AtlassianProductAdapter,
   ContextGraphService,
-} from '../src/services/contextGraph.js';
-import { evaluateShipReadiness, filterGapsBySeverity } from '../src/services/readiness.js';
+} from '../src/services/contextGraph';
+import { evaluateShipReadiness, filterGapsBySeverity } from '../src/services/readiness';
 import {
   buildDecisionGateRequest,
   dispatchDecisionGate,
   signDecisionGate,
   verifySignedDecisionGate,
-} from '../src/bridge/decisionCard.js';
-import { handleMcpToolCall, MCP_TOOL_DEFINITIONS } from '../src/mcp/tools.js';
-import { createRovoActions } from '../src/rovo/actions.js';
-import { createForgeResolvers } from '../src/resolvers/index.js';
-import { buildPanelDisplayModel } from '../src/frontend/index.js';
+} from '../src/bridge/decisionCard';
+import { handleMcpToolCall, MCP_TOOL_DEFINITIONS } from '../src/mcp/tools';
+import { createRovoActions } from '../src/rovo/actions';
+import { createForgeResolvers } from '../src/resolvers/index';
+import { buildPanelDisplayModel } from '../src/frontend/index';
 
 const FIXED_NOW = () => new Date('2026-12-04T18:00:00.000Z');
 

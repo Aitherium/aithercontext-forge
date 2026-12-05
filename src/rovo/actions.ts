@@ -1,4 +1,4 @@
-import { handleMcpToolCall, McpRuntimeDeps } from '../mcp/tools.js';
+import { handleMcpToolCall, McpRuntimeDeps } from '../mcp/tools';
 
 export interface RovoActionResponse {
   ok: boolean;
@@ -68,7 +68,7 @@ export function createRovoActions(deps: McpRuntimeDeps) {
   };
 }
 
-import { ContextGraphService } from '../services/contextGraph.js';
+import { ContextGraphService } from '../services/contextGraph';
 
 const defaultRovoActions = createRovoActions({
   contextService: new ContextGraphService({

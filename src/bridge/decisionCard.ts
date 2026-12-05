@@ -3,7 +3,7 @@ import {
   DecisionGateRequest,
   DecisionGateRequestSchema,
   ShipReadinessReport,
-} from '../types/context.js';
+} from '../types/context';
 
 export interface SignedDecisionEnvelope {
   payload: DecisionGateRequest;

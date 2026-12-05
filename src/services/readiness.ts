@@ -5,7 +5,7 @@ import {
   Severity,
   ShipReadinessReport,
   ShipReadinessReportSchema,
-} from '../types/context.js';
+} from '../types/context';
 
 export interface ReadinessPolicy {
   minScore?: number;
