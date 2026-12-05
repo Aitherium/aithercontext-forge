@@ -67,3 +67,40 @@ export function createRovoActions(deps: McpRuntimeDeps) {
     },
   };
 }
+
+import { ContextGraphService } from '../services/contextGraph.js';
+
+const defaultRovoActions = createRovoActions({
+  contextService: new ContextGraphService({
+    async fetchJiraIssue(issueKey: string) {
+      return {
+        key: issueKey,
+        summary: `Ship readiness check for ${issueKey}`,
+        status: 'In Review',
+        issueType: 'Story',
+        priority: 'High',
+        assignee: null,
+        reporter: null,
+        labels: ['aithercontext'],
+        acceptanceCriteriaPresent: true,
+        updatedAt: new Date().toISOString(),
+      };
+    },
+    async fetchLinkedConfluenceDocs() {
+      return [];
+    },
+    async fetchLinkedPullRequests() {
+      return [];
+    },
+    async fetchTeamworkGraphEdges() {
+      return [];
+    },
+  }),
+  bridgeSecret: process.env.AITHER_DECISION_SIGNING_SECRET,
+  bridgeWebhookUrl: process.env.AITHER_DECISION_WEBHOOK_URL,
+});
+
+export const getIssueContextGraphAction = defaultRovoActions.getIssueContextGraphAction;
+export const evaluateShipReadinessAction = defaultRovoActions.evaluateShipReadinessAction;
+export const listContextGapsAction = defaultRovoActions.listContextGapsAction;
+export const requestHumanDecisionGateAction = defaultRovoActions.requestHumanDecisionGateAction;
