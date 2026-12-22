@@ -2,7 +2,7 @@
   "name": "aithercontext-forge",
   "version": "1.0.0",
   "description": "AitherContext — Atlassian Forge + Rovo MCP Ship Readiness & Context Ledger bridging Jira, Confluence, Bitbucket, Teamwork Graph, and local-first human Decision Card gates.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "scripts": {
     "typecheck": "tsc --noEmit",
